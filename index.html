@@ -1,188 +1,335 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ISAAC ANTONY KALLUR JUDE — Software Developer & AI Engineer</title>
-    <!-- Google Fonts: Inter & JetBrains Mono -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Isaac Antony Kallur Jude — Software Developer & AI Engineer</title>
+<meta name="description" content="Isaac Antony Kallur Jude — Computer Science student and software developer working across AI, backend systems and computer vision.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- TOP SYSTEM TELEMETRY BAR -->
-    <div class="telemetry-bar">
-        <div class="container d-flex justify-content-between align-items-center">
-            <span class="telemetry-text">
-                <span class="status-indicator"></span> SYSTEM ONLINE // <strong>Kochi, IN & Liverpool, UK</strong>
-            </span>
-            <span class="text-secondary font-mono small">BSc CS @ Univ. of Liverpool</span>
-        </div>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- custom cursor -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-halo" aria-hidden="true"></div>
+
+<!-- ambient grain -->
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-nav" id="site-nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-mark">IAKJ</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#about" data-hover>About</a>
+      <a href="#experience" data-hover>Experience</a>
+      <a href="#projects" data-hover>Projects</a>
+      <a href="#skills" data-hover>Skills</a>
+      <a href="#education" data-hover>Education</a>
+      <a href="#contact" data-hover>Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" data-hover>About</a>
+    <a href="#experience" data-hover>Experience</a>
+    <a href="#projects" data-hover>Projects</a>
+    <a href="#skills" data-hover>Skills</a>
+    <a href="#education" data-hover>Education</a>
+    <a href="#contact" data-hover>Contact</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-field" aria-hidden="true">
+      <span class="blob blob-a"></span>
+      <span class="blob blob-b"></span>
+      <span class="blob blob-c"></span>
     </div>
 
-    <!-- MAIN CONTAINER -->
-    <main class="container main-wrapper py-5">
-        
-        <!-- HEADER / HERO INTRO -->
-        <section class="hero-section py-5">
-            <div class="row align-items-center">
-                <div class="col-lg-9">
-                    <div class="terminal-tag mb-3">
-                        <code>$ whoami --verbose</code>
-                    </div>
-                    <h1 class="display-4 fw-bold mb-3 tracking-tight text-main">
-                        ISAAC ANTONY KALLUR JUDE
-                    </h1>
-                    <p class="lead text-secondary mb-4 font-mono-sub">
-                        Software Developer building robust backend architectures, AI solutions, and full-stack systems from the screen down to the infrastructure layer.
-                    </p>
-                    <div class="d-flex flex-wrap gap-3 pt-2">
-                        <a href="https://wa.me/447867214746" target="_blank" class="btn btn-action-dark">
-                            <i class="bi bi-whatsapp me-2 text-success"></i> WhatsApp
-                        </a>
-                        <a href="mailto:isaacakj@gmail.com" class="btn btn-action-dark">
-                            <i class="bi bi-envelope me-2"></i> Gmail
-                        </a>
-                            <a href="https://instagram.com/isaacantonykj" target="_blank" class="btn btn-action-dark">
-                            <i class="bi bi-instagram me-2 text-danger"></i> Instagram
-                        </a>
-                        <a href="ISAAC ANTONY KALLUR JUDE-INDIA CV.pdf"" class="btn btn-action-dark">
-                            <i class="bi bi-file-earmark-text me-2 text-accent"></i> View 
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
+    <div class="hero-inner">
+      <p class="hero-eyebrow reveal">Software Developer — AI &amp; Backend</p>
+      <h1 class="hero-name">
+        <span class="reveal" style="--d:0">Isaac</span>
+        <span class="reveal" style="--d:1">Antony</span>
+        <span class="reveal" style="--d:2">Kallur Jude</span>
+      </h1>
+      <div class="hero-foot reveal" style="--d:3">
+        <p class="hero-statement">
+          I build backend systems and AI-driven applications, from trained computer vision
+          models to the infrastructure that keeps them running.
+        </p>
+        <dl class="hero-meta">
+          <div>
+            <dt>Based in</dt>
+            <dd>Kochi, India</dd>
+          </div>
+          <div>
+            <dt>Studying</dt>
+            <dd>BSc (Hons) Computer&nbsp;Science, University of Liverpool</dd>
+          </div>
+          <div>
+            <dt>Focus</dt>
+            <dd>Backend engineering, applied AI, computer vision</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
 
-        <hr class="section-divider my-4">
+    <a href="#about" class="scroll-cue" data-hover aria-label="Scroll to About section">
+      <span></span>
+    </a>
+  </section>
 
-        <!-- SELECTED WORK / PROJECTS -->
-        <section class="py-4" id="projects">
-            <div class="d-flex justify-content-between align-items-center mb-4">
-                <h2 class="h5 fw-bold font-mono uppercase tracking-wider mb-0 text-main">// Selected Projects</h2>
-                <span class="text-secondary small">Production & Prototypes</span>
-            </div>
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="section-head">
+      <span class="section-index">01</span>
+      <h2>About</h2>
+    </div>
 
-            <div class="row g-4">
-                <!-- Project 1 -->
-                <div class="col-md-6">
-                    <div class="work-card p-4 h-100 d-flex flex-column justify-content-between">
-                        <div>
-                            <div class="d-flex justify-content-between align-items-center mb-3">
-                                <span class="badge-code">AI & Vision</span>
-                                <span class="text-secondary small font-mono">Aug 2024 - Dec 2024</span>
-                            </div>
-                            <h3 class="h4 fw-bold mb-2 text-main">Real-Time Mask Detection System</h3>
-                            <p class="text-secondary small mb-4">
-                                Developed an AI-powered computer vision pipeline using Python, TensorFlow/Keras, and OpenCV. Trained a custom model on 2,000 images with real-time video processing and dynamic probability bounding box rendering.
-                            </p>
-                        </div>
-                        <div class="tech-tags">
-                            <span>Python</span><span>TensorFlow</span><span>OpenCV</span><span>Computer Vision</span>
-                        </div>
-                    </div>
-                </div>
+    <div class="about-grid">
+      <p class="about-statement reveal">
+        A Computer Science student who’d rather ship a working prototype than
+        talk about one — comfortable moving between model training and the
+        systems that put it in front of people.
+      </p>
+      <div class="about-body reveal">
+        <p>
+          I'm a Computer Science undergraduate at the University of Liverpool
+          (2022 – expected December 2026), based between Kochi, India and the UK.
+          My work sits at the intersection of backend engineering and applied
+          artificial intelligence — designing the services that hold a product
+          together, and the models that make it useful.
+        </p>
+        <p>
+          Recent work spans a real-time computer vision system built with
+          TensorFlow and OpenCV, a Flask-based collaborative platform for
+          students, and an ongoing internship building AI and backend
+          infrastructure at The UniTribe. I care about code that's built to
+          scale calmly rather than impressively.
+        </p>
+        <ul class="about-tags">
+          <li>Python</li><li>SQL</li><li>Computer Vision</li><li>Backend Systems</li><li>Cloud</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-                <!-- Project 2 -->
-                <div class="col-md-6">
-                    <div class="work-card p-4 h-100 d-flex flex-column justify-content-between">
-                        <div>
-                            <div class="d-flex justify-content-between align-items-center mb-3">
-                                <span class="badge-code">Full-Stack Web</span>
-                                <span class="text-secondary small font-mono">Jan 2023 - Feb 2024</span>
-                            </div>
-                            <h3 class="h4 fw-bold mb-2 text-main">Quizzio Student Platform</h3>
-                            <p class="text-secondary small mb-4">
-                                Project Coordinator & Backend Developer for a web-based flashcard collaborative ecosystem. Architected core backend services using Flask (Python) with database management and authentication via SQL.
-                            </p>
-                        </div>
-                        <div class="tech-tags">
-                            <span>Flask</span><span>Python</span><span>SQL</span><span>Team Coordination</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <!-- EXPERIENCE -->
+  <section class="experience" id="experience">
+    <div class="section-head">
+      <span class="section-index">02</span>
+      <h2>Experience</h2>
+    </div>
 
-        <hr class="section-divider my-5">
+    <ol class="timeline">
+      <li class="timeline-item reveal">
+        <div class="timeline-marker" aria-hidden="true"></div>
+        <div class="timeline-date font-mono">Sept 2025 — Feb 2026</div>
+        <div class="timeline-content">
+          <h3>Intern — AI &amp; Backend Development</h3>
+          <p class="timeline-org">The UniTribe</p>
+          <ul>
+            <li>Assisted in the development and integration of AI models to enhance user experience.</li>
+            <li>Supported backend architecture and implementation to improve infrastructure and scalability.</li>
+            <li>Collaborated with design and product teams to execute growth-related initiatives and support new platform features.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </section>
 
-        <!-- EXPERIENCE SECTION -->
-        <section class="py-4" id="experience">
-            <h2 class="h5 fw-bold font-mono uppercase tracking-wider mb-4 text-main">// Experience Record</h2>
-            
-            <div class="work-card p-4 mb-4">
-                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-3">
-                    <div>
-                        <h3 class="h5 fw-bold mb-1 text-main">Intern - AI & Backend Development</h3>
-                        <p class="text-accent font-mono small mb-0">The UniTribe</p>
-                    </div>
-                    <span class="badge-code mt-2 mt-md-0">Sept 2025 - Feb 2026</span>
-                </div>
-                <ul class="text-secondary small ps-3 mb-0">
-                    <li class="mb-2">Assisted in the development and integration of AI models to scale functional user experiences.</li>
-                    <li class="mb-2">Supported underlying backend architecture to optimize structural platform scalability.</li>
-                    <li>Collaborated tightly with design and product divisions to deploy growth engineering initiatives.</li>
-                </ul>
-            </div>
-        </section>
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="section-head">
+      <span class="section-index">03</span>
+      <h2>Selected Projects</h2>
+    </div>
 
-        <hr class="section-divider my-5">
+    <article class="project reveal">
+      <div class="project-number font-mono" aria-hidden="true">01</div>
+      <div class="project-body">
+        <div class="project-heading">
+          <h3>Quizzio</h3>
+          <span class="project-date font-mono">Jan 2023 — Feb 2024</span>
+        </div>
+        <p class="project-role">Web Application for Student Collaboration — Project Coordinator &amp; Backend Developer</p>
+        <p class="project-desc">
+          Coordinated a five-person team to deliver a web-based flashcard
+          platform, managing task delegation, meeting cadence and
+          communication to keep milestones on track. Built the backend with
+          Flask, implementing authentication and database management in SQL.
+        </p>
+        <p class="project-outcome">
+          Outcome: a deployed, functional prototype supporting user
+          registration, profile customisation and public flashcard sharing.
+        </p>
+        <ul class="tech-tags">
+          <li>Flask</li><li>Python</li><li>SQL</li><li>Team Coordination</li>
+        </ul>
+      </div>
+    </article>
 
-        <!-- TECHNICAL STACK & CREDENTIALS -->
-        <section class="py-4" id="skills">
-            <div class="row g-4">
-                <div class="col-lg-6">
-                    <div class="work-card p-4 h-100">
-                        <h2 class="h6 fw-bold font-mono uppercase tracking-wider mb-4 text-main">// Technical Stack</h2>
-                        <div class="mb-3">
-                            <strong class="small d-block text-main mb-1">LANGUAGES</strong>
-                            <p class="font-mono small mb-0 text-secondary">Python (Advanced), Java (Proficient), C/C++ (Foundational)</p>
-                        </div>
-                        <div class="mb-3">
-                            <strong class="small d-block text-main mb-1">WEB & DATABASES</strong>
-                            <p class="font-mono small mb-0 text-secondary">HTML, JavaScript, SQL (Design & Querying)</p>
-                        </div>
-                        <div>
-                            <strong class="small d-block text-main mb-1">TOOLS & CLOUD</strong>
-                            <p class="font-mono small mb-0 text-secondary">Git, TensorFlow, OpenCV, Azure Data Fundamentals (Certified), AWS Cloud Practitioner</p>
-                        </div>
-                    </div>
-                </div>
+    <article class="project project-alt reveal">
+      <div class="project-number font-mono" aria-hidden="true">02</div>
+      <div class="project-body">
+        <div class="project-heading">
+          <h3>Real-Time Mask Detection System</h3>
+          <span class="project-date font-mono">Aug 2024 — Dec 2024</span>
+        </div>
+        <p class="project-role">AI-powered computer vision application</p>
+        <p class="project-desc">
+          Built a computer vision pipeline to monitor mask compliance in real
+          time. Trained a custom image classification model on a balanced
+          dataset of 2,000 images, then implemented real-time video
+          processing that detects faces and applies a 51% probability
+          threshold to generate colour-coded bounding boxes.
+        </p>
+        <p class="project-outcome">
+          Outcome: a working demonstration of machine learning applied to
+          public health safety monitoring.
+        </p>
+        <ul class="tech-tags">
+          <li>Python</li><li>TensorFlow / Keras</li><li>OpenCV</li><li>Computer Vision</li>
+        </ul>
+      </div>
+    </article>
+  </section>
 
-                <div class="col-lg-6">
-                    <div class="work-card p-4 h-100">
-                        <h2 class="h6 fw-bold font-mono uppercase tracking-wider mb-4 text-main">// Education & Certifications</h2>
-                        <ul class="list-unstyled small text-secondary mb-0">
-                            <li class="mb-3">
-                                <strong class="text-main d-block">BSc (Hons) Computer Science</strong>
-                                University of Liverpool, UK (2022 - Expected Dec 2026)
-                            </li>
-                            <li class="mb-3">
-                                <strong class="text-main d-block">Microsoft Certified: Azure Data Fundamentals</strong>
-                                Official Microsoft Cloud Data Credential
-                            </li>
-                            <li class="mb-3">
-                                <strong class="text-main d-block">AWS Certified: Cloud Practitioner</strong>
-                                Amazon Web Services
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="section-head">
+      <span class="section-index">04</span>
+      <h2>Skills</h2>
+    </div>
 
-        <!-- FOOTER SECTION -->
-        <footer class="pt-5 mt-5 border-top border-secondary opacity-75 text-center font-mono small">
-            <p class="mb-2 text-main">Designed & Engineered with full precision.</p>
-            <p class="text-secondary"> 2026 ISAAC ANTONY KALLUR JUDE.</p>
-        </footer>
+    <div class="skills-grid">
+      <div class="skill-cluster reveal">
+        <h3>Languages</h3>
+        <ul class="pill-list">
+          <li>Python</li><li>Java</li><li>C / C++</li>
+        </ul>
+      </div>
+      <div class="skill-cluster reveal">
+        <h3>Web &amp; Databases</h3>
+        <ul class="pill-list">
+          <li>HTML</li><li>JavaScript</li><li>SQL</li>
+        </ul>
+      </div>
+      <div class="skill-cluster reveal">
+        <h3>AI &amp; Computer Vision</h3>
+        <ul class="pill-list">
+          <li>TensorFlow</li><li>OpenCV</li><li>Machine Learning</li><li>Custom Model Training</li>
+        </ul>
+      </div>
+      <div class="skill-cluster reveal">
+        <h3>Tools &amp; Cloud</h3>
+        <ul class="pill-list">
+          <li>Git</li><li>Azure Data Fundamentals</li><li>AWS Cloud Practitioner</li>
+        </ul>
+      </div>
+    </div>
 
-    </main>
+    <div class="languages reveal">
+      <h3>Languages Spoken</h3>
+      <div class="lang-row">
+        <span><strong>English</strong> — Fluent</span>
+        <span><strong>Malayalam</strong> — Native</span>
+        <span><strong>Hindi</strong> — Basic</span>
+      </div>
+    </div>
+  </section>
 
+  <!-- EDUCATION -->
+  <section class="education" id="education">
+    <div class="section-head">
+      <span class="section-index">05</span>
+      <h2>Education &amp; Certifications</h2>
+    </div>
+
+    <div class="edu-grid">
+      <ol class="timeline timeline-compact">
+        <li class="timeline-item reveal">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-date font-mono">2022 — Expected Dec 2026</div>
+          <div class="timeline-content">
+            <h3>BSc (Hons) Computer Science</h3>
+            <p class="timeline-org">University of Liverpool, UK</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-date font-mono">2020 — 2022</div>
+          <div class="timeline-content">
+            <h3>Higher Secondary Education (ISC)</h3>
+            <p class="timeline-org">St. Aloysius Convent I.S.C. School, Kochi, India</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="certifications reveal">
+        <h3>Certifications</h3>
+        <ul>
+          <li>Microsoft Certified: Azure Data Fundamentals</li>
+          <li>AWS Certified: Cloud Practitioner</li>
+          <li>Certified Training: Core Python</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <h2 class="contact-statement reveal">
+        Let's build<br>something<br>useful.
+      </h2>
+
+      <div class="contact-actions reveal">
+        <a class="btn btn-primary magnetic" data-hover href="mailto:isaacakj@gmail.com">
+          <span class="btn-label">Email</span>
+        </a>
+        <a class="btn btn-primary magnetic" data-hover href="https://wa.me/917994957136" target="_blank" rel="noopener noreferrer">
+          <span class="btn-label">WhatsApp</span>
+        </a>
+        <a class="btn btn-primary magnetic" data-hover href="https://www.linkedin.com/in/isaac-antony-k-j-b2757a253/" target="_blank" rel="noopener noreferrer">
+          <span class="btn-label">LinkedIn</span>
+        </a>
+        <a class="btn btn-primary magnetic" data-hover href="https://github.com/Isaac-Antony-KJ/Isaac-Antony-KJ.github.io" target="_blank" rel="noopener noreferrer">
+          <span class="btn-label">GitHub</span>
+        </a>
+      </div>
+
+      <div class="contact-cv reveal">
+        <a class="btn btn-outline magnetic" data-hover href="Isaac-Antony-Kallur-Jude-CV.pdf" target="_blank" rel="noopener noreferrer">
+          <span class="btn-label">View CV</span>
+        </a>
+        <a class="btn btn-outline magnetic" data-hover href="Isaac-Antony-Kallur-Jude-CV.pdf" download>
+          <span class="btn-label">Download CV</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>Isaac Antony Kallur Jude — Kochi, India &amp; Liverpool, UK</p>
+  <p class="font-mono">&copy; 2026</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
