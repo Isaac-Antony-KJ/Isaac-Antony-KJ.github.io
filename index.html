@@ -194,7 +194,7 @@
           Built a computer vision pipeline to monitor mask compliance in real
           time. Trained a custom image classification model on a balanced
           dataset of 2,000 images, then implemented real-time video
-          processing that detects faces and applies a 51% probability
+          processing that detects faces and applies a major probability
           threshold to generate colour-coded bounding boxes.
         </p>
         <p class="project-outcome">
@@ -203,6 +203,34 @@
         </p>
         <ul class="tech-tags">
           <li>Python</li><li>TensorFlow / Keras</li><li>OpenCV</li><li>Computer Vision</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- MOBILE DIALER APP PROJECT -->
+    <article class="project project-alt reveal">
+      <div class="project-number font-mono" aria-hidden="true">03</div>
+      <div class="project-body">
+        <div class="project-heading">
+          <h3>Android Mobile Dialer App</h3>
+          <span class="project-date font-mono">June 2026 — July 2026</span>
+        </div>
+        <p class="project-role">Android Application &amp; UI Implementation</p>
+        <p class="project-desc">
+          Developed a functional mobile dialer application designed for Android devices, 
+          featuring an intuitive design to create a list from phone contacts and checklist 
+          to call them and export a report at the end 
+        </p>
+        <p class="project-outcome">
+          Outcome: a responsive interface providing a service to track the calls made and to be made
+        </p>
+        <div style="margin-bottom: 1.4rem;">
+          <button class="btn btn-primary magnetic" id="openDialerModal" data-hover>
+            <span class="btn-label">Launch Live Demo</span>
+          </button>
+        </div>
+        <ul class="tech-tags">
+          <li>Android</li><li>Java / Kotlin</li><li>UI/UX Design</li><li>Mobile Development</li>
         </ul>
       </div>
     </article>
@@ -263,7 +291,7 @@
       <ol class="timeline timeline-compact">
         <li class="timeline-item reveal">
           <div class="timeline-marker" aria-hidden="true"></div>
-          <div class="timeline-date font-mono">2022 — Expected Dec 2026</div>
+          <div class="timeline-date font-mono">2022 — Dec 2026</div>
           <div class="timeline-content">
             <h3>BSc (Hons) Computer Science</h3>
             <p class="timeline-org">University of Liverpool, UK</p>
@@ -327,6 +355,19 @@
   </section>
 
 </main>
+
+<!-- DIALER APP LIVE DEMO MODAL -->
+<div class="dialer-modal-overlay" id="dialerModal" aria-hidden="true" role="dialog" aria-label="Mobile Dialer App Live Demo">
+  <div class="dialer-modal-content">
+    <div class="dialer-modal-header">
+      <h3>Mobile Dialer App — Live Preview</h3>
+      <button class="dialer-close-btn" id="closeDialerModal" aria-label="Close modal">&times;</button>
+    </div>
+    <div class="dialer-iframe-container">
+      <iframe src="https://isaac-antony-kj.github.io/mobile-dialer-app/" title="Mobile Dialer App Live Demo" loading="lazy"></iframe>
+    </div>
+  </div>
+</div>
 
 <footer class="site-footer">
   <p>Isaac Antony Kallur Jude — Kochi, India &amp; Liverpool, UK</p>
