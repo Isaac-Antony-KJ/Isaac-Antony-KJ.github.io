@@ -178,4 +178,40 @@
       }, { passive: true });
     }
   }
+
+  /* ---------------------------------------------------------
+     Mobile Dialer App Modal Controller
+  --------------------------------------------------------- */
+  const openModalBtn = document.getElementById('openDialerModal');
+  const closeModalBtn = document.getElementById('closeDialerModal');
+  const dialerModal = document.getElementById('dialerModal');
+
+  if (openModalBtn && closeModalBtn && dialerModal) {
+    const toggleModal = (open) => {
+      dialerModal.classList.toggle('is-open', open);
+      dialerModal.setAttribute('aria-hidden', String(!open));
+      document.body.style.overflow = open ? 'hidden' : '';
+    };
+
+    openModalBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      toggleModal(true);
+    });
+
+    closeModalBtn.addEventListener('click', () => toggleModal(false));
+
+    // Close modal when clicking outside content area on overlay
+    dialerModal.addEventListener('click', (e) => {
+      if (e.target === dialerModal) {
+        toggleModal(false);
+      }
+    });
+
+    // Close modal on Escape key
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && dialerModal.classList.contains('is-open')) {
+        toggleModal(false);
+      }
+    });
+  }
 })();
